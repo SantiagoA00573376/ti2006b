@@ -19,6 +19,8 @@
 # MAGIC | **Filtering / sampling** | None besides removing missing values. |
 # MAGIC
 # MAGIC Both channels are drawn from the **same** distribution, so any difference between them is random noise, not a real channel effect.
+# MAGIC
+# MAGIC > **Edited on GitHub:** this note was added in the GitHub web editor and pulled back into the Databricks Git folder.
 
 # COMMAND ----------
 
