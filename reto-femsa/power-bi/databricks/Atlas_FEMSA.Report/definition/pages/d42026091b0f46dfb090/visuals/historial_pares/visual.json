@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "historial_pares",
+  "position": {
+    "x": 35,
+    "y": 520,
+    "width": 1190,
+    "height": 146,
+    "z": 10300,
+    "tabOrder": 10300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "sociedad"
+                }
+              },
+              "queryRef": "Relaciones.sociedad",
+              "nativeQueryRef": "sociedad",
+              "displayName": "Sociedad"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "moneda"
+                }
+              },
+              "queryRef": "Relaciones.moneda",
+              "nativeQueryRef": "moneda",
+              "displayName": "Moneda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "familia_cargo"
+                }
+              },
+              "queryRef": "Relaciones.familia_cargo",
+              "nativeQueryRef": "familia_cargo",
+              "displayName": "Familia cargo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "familia_abono"
+                }
+              },
+              "queryRef": "Relaciones.familia_abono",
+              "nativeQueryRef": "familia_abono",
+              "displayName": "Familia abono"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "asientos_par_revision"
+                }
+              },
+              "queryRef": "Relaciones.asientos_par_revision",
+              "nativeQueryRef": "asientos_par_revision",
+              "displayName": "Asientos del corte"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "asientos_par_base"
+                }
+              },
+              "queryRef": "Relaciones.asientos_par_base",
+              "nativeQueryRef": "asientos_par_base",
+              "displayName": "Asientos históricos"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Relaciones"
+                    }
+                  },
+                  "Property": "estado_recurrencia"
+                }
+              },
+              "queryRef": "Relaciones.estado_recurrencia",
+              "nativeQueryRef": "estado_recurrencia",
+              "displayName": "Frecuencia histórica"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Relaciones"
+                  }
+                },
+                "Property": "asientos_par_revision"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Historial de pares de familias · universo evaluado'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#132C31'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
